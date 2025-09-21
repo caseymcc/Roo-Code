@@ -1,0 +1,22 @@
+{
+	"name": "@roo-code/standalone-server",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"description": "Fastify-powered entrypoint for running Roo in a standalone Node runtime.",
+	"scripts": {
+		"dev": "tsx watch src/index.ts",
+		"start": "node --enable-source-maps dist/index.js",
+		"build": "tsc -p tsconfig.build.json",
+		"lint": "eslint src --ext=ts --max-warnings=0",
+		"check-types": "tsc --noEmit",
+		"clean": "rimraf dist .turbo"
+	},
+	"dependencies": {
+		"@roo-code/platform": "workspace:^"
+	},
+	"devDependencies": {
+		"@roo-code/config-eslint": "workspace:^",
+		"@roo-code/config-typescript": "workspace:^"
+	}
+}
